@@ -1,0 +1,12 @@
+[SddmGreeterTheme]
+Name=Pale Runes
+Description=Near-white retro-terminal SDDM theme with cyber-occult sigils, faint rune marquees, and animated grey cellular static.
+Author=Hermes Agent
+Copyright=(c) 2026
+License=CC-BY-SA-4.0
+Type=sddm-theme
+Version=1.0.0
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=pale-runes
+Theme-API=2.0
